@@ -1,1 +1,1 @@
-Welcome to the wblms wiki!
+This documentation is devoted to the Professional Development System at West Bay Residential Services Inc.
